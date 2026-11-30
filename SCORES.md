@@ -607,17 +607,40 @@ Doubles: Benny and Ben Hull won together; Benny lost with Chris and with Dale. S
 
 ---
 
-## Cumulative after Week 11
+---
+
+## Week 12
+
+Attendees: **Benny and Ben Hull**. Two-player singles-only night; eight matches.
+
+| Game | Winner | Loser | Game score (winner–loser) |
+|---:|---|---|---|
+| 1 | Ben Hull | Benny | 11–5 |
+| 2 | Ben Hull | Benny | 11–9 |
+| 3 | Ben Hull | Benny | 11–6 |
+| 4 | Ben Hull | Benny | 12–10 |
+| 5 | Ben Hull | Benny | 11–7 |
+| 6 | Ben Hull | Benny | 14–12 |
+| 7 | Ben Hull | Benny | 13–11 |
+| 8 | Ben Hull | Benny | 13–11 |
+
+**Week 12 singles:** Ben Hull 8–0 (100%); Benny 0–8 (0%). **Singles champion: Ben Hull.**
+
+**Doubles:** not played. **Bonus:** none recorded.
+
+---
+
+## Cumulative after Week 12
 
 ### Overall standings (singles + doubles)
 
 | Rank | Player | Wins | Losses | Win % | Weeks played |
 |---:|---|---:|---:|---:|---:|
 | 1 | Dale Cobley | 52 | 17 | 75.4% | 11 |
-| 2 | Christian Barton | 37 | 27 | 57.8% | 10 |
-| 3 | Ben Hull | 30 | 27 | 52.6% | 9 |
+| 2 | Ben Hull | 38 | 27 | 58.5% | 10 |
+| 3 | Christian Barton | 37 | 27 | 57.8% | 10 |
 | 4 | Owen Jones | 3 | 3 | 50.0% | 1 |
-| 5 | Benny | 13 | 57 | 18.6% | 11 |
+| 5 | Benny | 13 | 65 | 16.7% | 12 |
 | 6 | Matt | 0 | 4 | 0.0% | 1 |
 
 ### Singles standings
@@ -626,9 +649,9 @@ Doubles: Benny and Ben Hull won together; Benny lost with Chris and with Dale. S
 |---:|---|---:|---:|---:|
 | 1 | Dale Cobley | 36 | 8 | 81.8% |
 | 2 | Owen Jones | 2 | 1 | 66.7% |
-| 3 | Christian Barton | 22 | 17 | 56.4% |
-| 4 | Ben Hull | 18 | 17 | 51.4% |
-| 5 | Benny | 7 | 38 | 15.6% |
+| 3 | Ben Hull | 26 | 17 | 60.5% |
+| 4 | Christian Barton | 22 | 17 | 56.4% |
+| 5 | Benny | 7 | 46 | 13.2% |
 | 6 | Matt | 0 | 4 | 0.0% |
 
 ### Doubles standings
@@ -648,8 +671,8 @@ Wins–losses from the **row player’s** perspective. Bonus games excluded.
 
 | Player | Benny | Ben Hull | Christian Barton | Dale Cobley | Owen Jones | Matt |
 |---|---:|---:|---:|---:|---:|---:|
-| Benny | — | 5–8 | 1–13 | 0–16 | 0–1 | 1–0 |
-| Ben Hull | 8–5 | — | 4–5 | 5–7 | — | 1–0 |
+| Benny | — | 5–16 | 1–13 | 0–16 | 0–1 | 1–0 |
+| Ben Hull | 16–5 | — | 4–5 | 5–7 | — | 1–0 |
 | Christian Barton | 13–1 | 5–4 | — | 3–11 | 0–1 | 1–0 |
 | Dale Cobley | 16–0 | 7–5 | 11–3 | — | 1–0 | 1–0 |
 | Owen Jones | 1–0 | — | 1–0 | 0–1 | — | — |
@@ -670,5 +693,6 @@ Wins–losses from the **row player’s** perspective. Bonus games excluded.
 | 9 | Chris (3–0) | Benny / Chris / Dale (2–1 joint) |
 | 10 | Dale Cobley (4–2; 66.7%, win-% tiebreak over Ben Hull 4–3) | Not played |
 | 11 | Dale Cobley (4–0) | Ben Hull (3–0) |
+| 12 | Ben Hull (8–0) | Not played |
 
-**Audit:** 85 scored singles matches and 25 scored doubles matches. Singles wins/losses reconcile at 85 each; doubles player wins/losses reconcile at 50 each. Historical Weeks 1–10 preserved unchanged. Week 5 pickleball, Week 6 Benny spotlight, Week 8 11–1 point score and Week 9 corrected doubles remain intact.
+**Audit:** 93 scored singles matches and 25 scored doubles matches. Singles wins/losses reconcile at 93 each; doubles player wins/losses reconcile at 50 each. Week 12 adds eight singles wins for Ben Hull and eight singles losses for Benny. No changes to historical Weeks 1–11.
