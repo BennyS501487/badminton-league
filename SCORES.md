@@ -630,28 +630,55 @@ Attendees: **Benny and Ben Hull**. Two-player singles-only night; eight matches.
 
 ---
 
-## Cumulative after Week 12
+---
+
+## Week 13
+
+**Attendees:** Benny, Ben Hull and Dale Cobley. Singles only; ten games. Ben refers to Ben Hull throughout.
+
+| Game | Winner | Loser | Score |
+|---:|---|---|---|
+| 1 | Benny | Ben Hull | 11–5 |
+| 2 | Dale Cobley | Ben Hull | 11–8 |
+| 3 | Dale Cobley | Benny | 11–9 |
+| 4 | Benny | Ben Hull | 11–8 |
+| 5 | Ben Hull | Dale Cobley | 11–9 |
+| 6 | Dale Cobley | Benny | 11–6 |
+| 7 | Ben Hull | Benny | 11–8 |
+| 8 | Dale Cobley | Ben Hull | 12–10 |
+| 9 | Dale Cobley | Benny | 11–9 |
+| 10 | Ben Hull | Benny | 14–12 |
+
+**Game 10 highlight:** The final 14–12 overtime game between Ben Hull and Benny was controversial. Ben Hull remains the recorded winner; the nature of the controversy was not specified.
+
+**Weekly records:** Dale 5–1 (83.3%), Ben Hull 3–4 (42.9%), Benny 2–5 (28.6%).
+
+**Singles champion:** Dale Cobley. **Doubles:** not played. **Bonus matches:** none recorded.
+
+---
+
+## Cumulative after Week 13
 
 ### Overall standings (singles + doubles)
 
 | Rank | Player | Wins | Losses | Win % | Weeks played |
 |---:|---|---:|---:|---:|---:|
-| 1 | Dale Cobley | 52 | 17 | 75.4% | 11 |
-| 2 | Ben Hull | 38 | 27 | 58.5% | 10 |
-| 3 | Christian Barton | 37 | 27 | 57.8% | 10 |
+| 1 | Dale Cobley | 57 | 18 | 76.0% | 12 |
+| 2 | Christian Barton | 37 | 27 | 57.8% | 10 |
+| 3 | Ben Hull | 41 | 31 | 56.9% | 11 |
 | 4 | Owen Jones | 3 | 3 | 50.0% | 1 |
-| 5 | Benny | 13 | 65 | 16.7% | 12 |
+| 5 | Benny | 15 | 70 | 17.6% | 13 |
 | 6 | Matt | 0 | 4 | 0.0% | 1 |
 
 ### Singles standings
 
 | Rank | Player | Wins | Losses | Win % |
 |---:|---|---:|---:|---:|
-| 1 | Dale Cobley | 36 | 8 | 81.8% |
+| 1 | Dale Cobley | 41 | 9 | 82.0% |
 | 2 | Owen Jones | 2 | 1 | 66.7% |
-| 3 | Ben Hull | 26 | 17 | 60.5% |
+| 3 | Ben Hull | 29 | 21 | 58.0% |
 | 4 | Christian Barton | 22 | 17 | 56.4% |
-| 5 | Benny | 7 | 46 | 13.2% |
+| 5 | Benny | 9 | 51 | 15.0% |
 | 6 | Matt | 0 | 4 | 0.0% |
 
 ### Doubles standings
@@ -671,14 +698,15 @@ Wins–losses from the **row player’s** perspective. Bonus games excluded.
 
 | Player | Benny | Ben Hull | Christian Barton | Dale Cobley | Owen Jones | Matt |
 |---|---:|---:|---:|---:|---:|---:|
-| Benny | — | 5–16 | 1–13 | 0–16 | 0–1 | 1–0 |
-| Ben Hull | 16–5 | — | 4–5 | 5–7 | — | 1–0 |
+| Benny | — | 7–18 | 1–13 | 0–19 | 0–1 | 1–0 |
+| Ben Hull | 18–7 | — | 4–5 | 6–9 | — | 1–0 |
 | Christian Barton | 13–1 | 5–4 | — | 3–11 | 0–1 | 1–0 |
-| Dale Cobley | 16–0 | 7–5 | 11–3 | — | 1–0 | 1–0 |
+| Dale Cobley | 19–0 | 9–6 | 11–3 | — | 1–0 | 1–0 |
 | Owen Jones | 1–0 | — | 1–0 | 0–1 | — | — |
 | Matt | 0–1 | 0–1 | 0–1 | 0–1 | — | — |
 
 ### Weekly champions
+
 
 | Week | Singles | Doubles |
 |---|---|---|
@@ -694,5 +722,6 @@ Wins–losses from the **row player’s** perspective. Bonus games excluded.
 | 10 | Dale Cobley (4–2; 66.7%, win-% tiebreak over Ben Hull 4–3) | Not played |
 | 11 | Dale Cobley (4–0) | Ben Hull (3–0) |
 | 12 | Ben Hull (8–0) | Not played |
+| 13 | Dale Cobley (5–1; 83.3%) | Not played |
 
-**Audit:** 93 scored singles matches and 25 scored doubles matches. Singles wins/losses reconcile at 93 each; doubles player wins/losses reconcile at 50 each. Week 12 adds eight singles wins for Ben Hull and eight singles losses for Benny. No changes to historical Weeks 1–11.
+**Audit:** 103 scored singles matches and 25 scored doubles matches. Singles player wins and losses each total 103; doubles player wins and losses each total 50. Week 13 adds ten singles matches, no doubles, no bonus games. The preceding twelve weeks remain unchanged.
