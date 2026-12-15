@@ -1,6 +1,6 @@
 # Badminton League — canonical score ledger
 
-Updated through **Week 11**. This is the complete scored match history used to rebuild the scoreboard, standings and head-to-head records.
+Updated through **Week 14**. This is the complete scored match history used to rebuild the scoreboard, standings and head-to-head records.
 
 ## Players
 
@@ -657,15 +657,48 @@ Attendees: **Benny and Ben Hull**. Two-player singles-only night; eight matches.
 
 ---
 
-## Cumulative after Week 13
+## Week 14
+
+**Attendees:** Ben Hull, Christian Barton and Dale Cobley. Benny, Owen Jones and Matt absent. Singles only; eleven games. Ben refers to Ben Hull. Individual point scores were not supplied.
+
+### Singles matches
+
+| Winner | Loser | Count |
+|---|---|---:|
+| Ben Hull | Christian Barton | 3 |
+| Dale Cobley | Christian Barton | 3 |
+| Dale Cobley | Ben Hull | 3 |
+| Ben Hull | Dale Cobley | 2 |
+
+**Singles results**
+
+| Player | W | L | Win % |
+|---|---:|---:|---:|
+| Dale Cobley | 6 | 2 | 75.0% |
+| Ben Hull | 5 | 3 | 62.5% |
+| Christian Barton | 0 | 6 | 0.0% |
+
+**Singles winner:** Dale Cobley (6–2). Chris lost both series 0–3.
+
+### Doubles matches
+
+Not played.
+
+### Bonus / non-league matches
+
+- None recorded.
+
+---
+
+## Cumulative after Week 14
 
 ### Overall standings (singles + doubles)
 
 | Rank | Player | Wins | Losses | Win % | Weeks played |
 |---:|---|---:|---:|---:|---:|
-| 1 | Dale Cobley | 57 | 18 | 76.0% | 12 |
-| 2 | Christian Barton | 37 | 27 | 57.8% | 10 |
-| 3 | Ben Hull | 41 | 31 | 56.9% | 11 |
+| 1 | Dale Cobley | 63 | 20 | 75.9% | 13 |
+| 2 | Ben Hull | 46 | 34 | 57.5% | 12 |
+| 3 | Christian Barton | 37 | 33 | 52.9% | 11 |
 | 4 | Owen Jones | 3 | 3 | 50.0% | 1 |
 | 5 | Benny | 15 | 70 | 17.6% | 13 |
 | 6 | Matt | 0 | 4 | 0.0% | 1 |
@@ -674,10 +707,10 @@ Attendees: **Benny and Ben Hull**. Two-player singles-only night; eight matches.
 
 | Rank | Player | Wins | Losses | Win % |
 |---:|---|---:|---:|---:|
-| 1 | Dale Cobley | 41 | 9 | 82.0% |
+| 1 | Dale Cobley | 47 | 11 | 81.0% |
 | 2 | Owen Jones | 2 | 1 | 66.7% |
-| 3 | Ben Hull | 29 | 21 | 58.0% |
-| 4 | Christian Barton | 22 | 17 | 56.4% |
+| 3 | Ben Hull | 34 | 24 | 58.6% |
+| 4 | Christian Barton | 22 | 23 | 48.9% |
 | 5 | Benny | 9 | 51 | 15.0% |
 | 6 | Matt | 0 | 4 | 0.0% |
 
@@ -699,9 +732,9 @@ Wins–losses from the **row player’s** perspective. Bonus games excluded.
 | Player | Benny | Ben Hull | Christian Barton | Dale Cobley | Owen Jones | Matt |
 |---|---:|---:|---:|---:|---:|---:|
 | Benny | — | 7–18 | 1–13 | 0–19 | 0–1 | 1–0 |
-| Ben Hull | 18–7 | — | 4–5 | 6–9 | — | 1–0 |
-| Christian Barton | 13–1 | 5–4 | — | 3–11 | 0–1 | 1–0 |
-| Dale Cobley | 19–0 | 9–6 | 11–3 | — | 1–0 | 1–0 |
+| Ben Hull | 18–7 | — | 7–5 | 8–12 | — | 1–0 |
+| Christian Barton | 13–1 | 5–7 | — | 3–14 | 0–1 | 1–0 |
+| Dale Cobley | 19–0 | 12–8 | 14–3 | — | 1–0 | 1–0 |
 | Owen Jones | 1–0 | — | 1–0 | 0–1 | — | — |
 | Matt | 0–1 | 0–1 | 0–1 | 0–1 | — | — |
 
@@ -723,5 +756,6 @@ Wins–losses from the **row player’s** perspective. Bonus games excluded.
 | 11 | Dale Cobley (4–0) | Ben Hull (3–0) |
 | 12 | Ben Hull (8–0) | Not played |
 | 13 | Dale Cobley (5–1; 83.3%) | Not played |
+| 14 | Dale Cobley (6–2; 75.0%) | Not played |
 
-**Audit:** 103 scored singles matches and 25 scored doubles matches. Singles player wins and losses each total 103; doubles player wins and losses each total 50. Week 13 adds ten singles matches, no doubles, no bonus games. The preceding twelve weeks remain unchanged.
+**Audit:** 114 scored singles matches and 25 scored doubles matches. Singles wins and losses each total 114; doubles player wins and losses each total 50. Week 14 adds 11 singles matches and no doubles or bonus matches. Prior weeks remain unchanged.
